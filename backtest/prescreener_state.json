@@ -1,52 +1,52 @@
 {
   "snapshots": {
     "AAPL": {
-      "price": 353.614990234375,
+      "price": 354.3700866699219,
       "volume_ratio": 0.0,
-      "ts": 1796060448.6067483,
+      "ts": 1796061043.8188057,
       "last_full_scan_ts": 1796058647.2587187
     },
     "AMZN": {
-      "price": 256.625,
+      "price": 256.6099853515625,
       "volume_ratio": 0.0,
-      "ts": 1796060448.7511697,
+      "ts": 1796061044.0723655,
       "last_full_scan_ts": 1796058051.775676
     },
     "META": {
-      "price": 630.989990234375,
+      "price": 632.1099853515625,
       "volume_ratio": 0.0,
-      "ts": 1796060448.9132407,
+      "ts": 1796061044.3101046,
       "last_full_scan_ts": 1796058651.8772902
     },
     "MSFT": {
-      "price": 490.55999755859375,
+      "price": 490.83990478515625,
       "volume_ratio": 0.0,
-      "ts": 1796060449.1016865,
+      "ts": 1796061044.6407466,
       "last_full_scan_ts": 1796058656.825834
     },
     "NVDA": {
-      "price": 151.9199981689453,
+      "price": 151.14999389648438,
       "volume_ratio": 0.0,
-      "ts": 1796060449.258467,
-      "last_full_scan_ts": 1796058057.303627
+      "ts": 1796061044.878178,
+      "last_full_scan_ts": 1796061051.1633754
     },
     "QQQ": {
-      "price": 658.9149780273438,
+      "price": 659.0800170898438,
       "volume_ratio": 0.0,
-      "ts": 1796060449.4289489,
+      "ts": 1796061045.1483293,
       "last_full_scan_ts": 1796058062.7947578
     },
     "SPY": {
-      "price": 732.9400024414062,
+      "price": 733.3107299804688,
       "volume_ratio": 0.0,
-      "ts": 1796060449.6052787,
-      "last_full_scan_ts": 1796056876.9854405
+      "ts": 1796061045.4488533,
+      "last_full_scan_ts": 1796061060.8866816
     },
     "TSLA": {
-      "price": 409.9549865722656,
+      "price": 411.20001220703125,
       "volume_ratio": 0.0,
-      "ts": 1796060449.7721026,
-      "last_full_scan_ts": 1796059866.2326217
+      "ts": 1796061045.7031446,
+      "last_full_scan_ts": 1796061055.94207
     }
   },
   "ai_cache": {
@@ -70,7 +70,7 @@
     },
     "NVDA": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZUGbdqXei1rQbxKj4Lc'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZY5HmTtZhT2yNhEfVcZ'}",
         "analysis": null
       },
       "was_flagged": true,
@@ -88,7 +88,7 @@
     },
     "TSLA": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZWZwKUu2PGcCjr9dtiV'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZY5eFG1Uf5inNQRmeeC'}",
         "analysis": null
       },
       "was_flagged": true,
@@ -115,7 +115,7 @@
     },
     "SPY": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZSmbF6jEVrfHsQPVZ5V'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZY61TiNM1G24u6S3goq'}",
         "analysis": null
       },
       "was_flagged": false,
@@ -123,5 +123,5 @@
       "score": 0
     }
   },
-  "saved_at": "2026-11-30T12:40:49-05:00"
+  "saved_at": "2026-11-30T12:51:02-05:00"
 }
