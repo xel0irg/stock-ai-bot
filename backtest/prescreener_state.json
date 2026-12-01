@@ -1,61 +1,61 @@
 {
   "snapshots": {
     "AAPL": {
-      "price": 349.9200134277344,
+      "price": 350.2340087890625,
       "volume_ratio": 0.0,
-      "ts": 1796149846.7825522,
+      "ts": 1796150446.4905603,
       "last_full_scan_ts": 1796147476.5237308
     },
     "AMZN": {
-      "price": 258.364990234375,
+      "price": 258.6600036621094,
       "volume_ratio": 0.0,
-      "ts": 1796149847.0187476,
+      "ts": 1796150446.8217363,
       "last_full_scan_ts": 1796149255.93267
     },
     "META": {
-      "price": 650.4199829101562,
+      "price": 650.5150146484375,
       "volume_ratio": 0.0,
-      "ts": 1796149847.2887683,
-      "last_full_scan_ts": 1796146256.662123
+      "ts": 1796150447.0911672,
+      "last_full_scan_ts": 1796150455.9775949
     },
     "MSFT": {
-      "price": 475.6600036621094,
+      "price": 474.8599853515625,
       "volume_ratio": 0.0,
-      "ts": 1796149847.5381203,
-      "last_full_scan_ts": 1796146261.9768164
+      "ts": 1796150447.4219525,
+      "last_full_scan_ts": 1796150472.3937516
     },
     "NVDA": {
-      "price": 156.625,
+      "price": 156.3800048828125,
       "volume_ratio": 0.0,
-      "ts": 1796149847.7889607,
+      "ts": 1796150447.70669,
       "last_full_scan_ts": 1796148064.0682194
     },
     "QQQ": {
-      "price": 667.6193237304688,
+      "price": 667.6199951171875,
       "volume_ratio": 0.0,
-      "ts": 1796149848.0266838,
+      "ts": 1796150447.9999008,
       "last_full_scan_ts": 1796148071.0204144
     },
     "SPY": {
-      "price": 738.1950073242188,
+      "price": 738.4010009765625,
       "volume_ratio": 0.0,
-      "ts": 1796149848.3195589,
+      "ts": 1796150448.3026092,
       "last_full_scan_ts": 1796147483.7986004
     },
     "TSLA": {
-      "price": 422.8550109863281,
+      "price": 422.82000732421875,
       "volume_ratio": 0.0,
-      "ts": 1796149848.5249128,
-      "last_full_scan_ts": 1796146267.0818157
+      "ts": 1796150448.551664,
+      "last_full_scan_ts": 1796150488.1673684
     }
   },
   "ai_cache": {
     "META": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbQN9oXtvhNRaR4eT7QS'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbVhhPwXbDu4D6CGEDnX'}",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790260889.5544274,
       "score": 0
     },
@@ -79,19 +79,19 @@
     },
     "MSFT": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbQNYRpyZ3zoNTbdwCim'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbViusK8Jpv6z3dmYhNb'}",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790693488.5340235,
       "score": 0
     },
     "TSLA": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbQNvMBjDXRMB4hqrCrx'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbVk5Gdafpy7LtHaveYn'}",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790696717.367168,
       "score": 0
     },
@@ -123,5 +123,5 @@
       "score": 0
     }
   },
-  "saved_at": "2026-12-01T13:30:48-05:00"
+  "saved_at": "2026-12-01T13:41:30-05:00"
 }
