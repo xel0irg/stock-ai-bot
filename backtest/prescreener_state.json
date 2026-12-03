@@ -1,61 +1,61 @@
 {
   "snapshots": {
     "AAPL": {
-      "price": 345.8800048828125,
+      "price": 345.9200134277344,
       "volume_ratio": 0.0,
-      "ts": 1796321457.4871757,
+      "ts": 1796322047.156635,
       "last_full_scan_ts": 1796320864.8447614
     },
     "AMZN": {
-      "price": 260.5,
+      "price": 259.20550537109375,
       "volume_ratio": 0.0,
-      "ts": 1796321457.627485,
-      "last_full_scan_ts": 1796318466.0565174
+      "ts": 1796322047.4271574,
+      "last_full_scan_ts": 1796322056.597642
     },
     "META": {
-      "price": 632.3599853515625,
+      "price": 629.905029296875,
       "volume_ratio": 0.0,
-      "ts": 1796321457.7909343,
-      "last_full_scan_ts": 1796318472.427128
+      "ts": 1796322047.8169816,
+      "last_full_scan_ts": 1796322061.9962807
     },
     "MSFT": {
-      "price": 468.3800048828125,
+      "price": 467.5133056640625,
       "volume_ratio": 0.0,
-      "ts": 1796321457.9566119,
-      "last_full_scan_ts": 1796318449.522746
+      "ts": 1796322048.4458635,
+      "last_full_scan_ts": 1796322085.7728403
     },
     "NVDA": {
-      "price": 150.50999450683594,
+      "price": 149.3300018310547,
       "volume_ratio": 0.0,
-      "ts": 1796321458.1440332,
-      "last_full_scan_ts": 1796321462.919896
+      "ts": 1796322048.732635,
+      "last_full_scan_ts": 1796322067.818154
     },
     "QQQ": {
-      "price": 673.4600219726562,
+      "price": 671.2650146484375,
       "volume_ratio": 0.0,
-      "ts": 1796321458.3324795,
-      "last_full_scan_ts": 1796318477.765167
+      "ts": 1796322049.0150552,
+      "last_full_scan_ts": 1796322073.936384
     },
     "SPY": {
-      "price": 739.8350219726562,
+      "price": 738.0,
       "volume_ratio": 0.0,
-      "ts": 1796321458.5257223,
+      "ts": 1796322049.3169336,
       "last_full_scan_ts": 1796320260.8190072
     },
     "TSLA": {
-      "price": 428.3505859375,
+      "price": 427.06500244140625,
       "volume_ratio": 0.0,
-      "ts": 1796321458.7226536,
-      "last_full_scan_ts": 1796318460.4428375
+      "ts": 1796322049.6532562,
+      "last_full_scan_ts": 1796322079.3635812
     }
   },
   "ai_cache": {
     "META": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfBEv5LdTaWgUQRqYNJb'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfFoWwwBK4meXTRFAWnz'}",
         "analysis": null
       },
-      "was_flagged": false,
+      "was_flagged": true,
       "cached_at": 1790260889.5544274,
       "score": 0
     },
@@ -70,7 +70,7 @@
     },
     "NVDA": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfF3MRUKr2YRGyYk2wwW'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfFowxqQ6sqkWX54baTV'}",
         "analysis": null
       },
       "was_flagged": true,
@@ -79,16 +79,16 @@
     },
     "MSFT": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfBDDxZmy2oJ4qaPw2kB'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfFqGg1H7LpDCKFhFRdT'}",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790693488.5340235,
       "score": 0
     },
     "TSLA": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfBE2srQittxKBr41PeH'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfFpoKhoUS72YgiyFXTf'}",
         "analysis": null
       },
       "was_flagged": true,
@@ -97,19 +97,19 @@
     },
     "AMZN": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfBESqW3HNyqrdtAbb4V'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfFo7jC1hotafmQDMZjv'}",
         "analysis": null
       },
-      "was_flagged": false,
+      "was_flagged": true,
       "cached_at": 1790700655.4162,
       "score": 0
     },
     "QQQ": {
       "result": {
-        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfBFJvWva8DSN6BiCqZE'}",
+        "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChfFpQ7CRSnv8RN4caYjE'}",
         "analysis": null
       },
-      "was_flagged": false,
+      "was_flagged": true,
       "cached_at": 1790700669.302491,
       "score": 0
     },
@@ -123,5 +123,5 @@
       "score": 0
     }
   },
-  "saved_at": "2026-12-03T13:11:04-05:00"
+  "saved_at": "2026-12-03T13:21:27-05:00"
 }
