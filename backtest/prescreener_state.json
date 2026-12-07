@@ -1,61 +1,61 @@
 {
   "snapshots": {
     "AAPL": {
-      "price": 346.3500061035156,
+      "price": 346.25,
       "volume_ratio": 0.0,
-      "ts": 1796665843.3422527,
+      "ts": 1796666443.2441306,
       "last_full_scan_ts": 1796665851.762905
     },
     "AMZN": {
-      "price": 255.0399932861328,
+      "price": 254.85000610351562,
       "volume_ratio": 0.0,
-      "ts": 1796665843.6229014,
-      "last_full_scan_ts": 1796662257.0019581
+      "ts": 1796666443.6510134,
+      "last_full_scan_ts": 1796666463.6400945
     },
     "META": {
-      "price": 652.1240234375,
+      "price": 651.5750122070312,
       "volume_ratio": 0.0,
-      "ts": 1796665843.8506773,
-      "last_full_scan_ts": 1796662263.066836
+      "ts": 1796666443.9688816,
+      "last_full_scan_ts": 1796666474.5588038
     },
     "MSFT": {
-      "price": 451.04998779296875,
+      "price": 450.69000244140625,
       "volume_ratio": 0.0,
-      "ts": 1796665844.149771,
-      "last_full_scan_ts": 1796662279.380505
+      "ts": 1796666444.3228219,
+      "last_full_scan_ts": 1796666493.7554426
     },
     "NVDA": {
-      "price": 129.80050659179688,
+      "price": 129.53109741210938,
       "volume_ratio": 0.0,
-      "ts": 1796665844.440536,
+      "ts": 1796666444.6609454,
       "last_full_scan_ts": 1796664654.3640978
     },
     "QQQ": {
-      "price": 642.0900268554688,
+      "price": 641.760009765625,
       "volume_ratio": 0.0,
-      "ts": 1796665844.7689936,
+      "ts": 1796666445.0141716,
       "last_full_scan_ts": 1796665857.7610028
     },
     "SPY": {
-      "price": 719.2849731445312,
+      "price": 719.3099975585938,
       "volume_ratio": 0.0,
-      "ts": 1796665845.0208464,
+      "ts": 1796666445.3971505,
       "last_full_scan_ts": 1796665864.0807278
     },
     "TSLA": {
-      "price": 365.9183044433594,
+      "price": 365.7550048828125,
       "volume_ratio": 0.0,
-      "ts": 1796665845.2244346,
+      "ts": 1796666445.6813369,
       "last_full_scan_ts": 1796662864.4872534
     }
   },
   "ai_cache": {
     "META": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChniBCiyrd3bZ5jR4a4Ci, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnoXekYFe5VgMHw7QZf1, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790260889.5544274,
       "score": 0
     },
@@ -79,7 +79,7 @@
     },
     "MSFT": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChniCQThmbxooEookBJi7, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnoZ4kwqLXMwEg6szJiP, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
       "was_flagged": false,
@@ -97,10 +97,10 @@
     },
     "AMZN": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChniAkVQd19VeAWjoNq2z, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnoWqsVeoJn4pvsz4XC8, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790700655.4162,
       "score": 0
     },
@@ -123,5 +123,5 @@
       "score": 0
     }
   },
-  "saved_at": "2026-12-07T12:51:06-05:00"
+  "saved_at": "2026-12-07T13:01:35-05:00"
 }
