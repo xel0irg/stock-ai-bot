@@ -1,51 +1,51 @@
 {
   "snapshots": {
     "AAPL": {
-      "price": 336.5,
+      "price": 338.3299865722656,
       "volume_ratio": 0.0,
-      "ts": 1797610849.3841739,
-      "last_full_scan_ts": 1797607876.9027474
+      "ts": 1797611451.3720455,
+      "last_full_scan_ts": 1797611470.8872585
     },
     "AMZN": {
-      "price": 265.3399963378906,
+      "price": 265.7900085449219,
       "volume_ratio": 0.0,
-      "ts": 1797610849.6157527,
+      "ts": 1797611451.644114,
       "last_full_scan_ts": 1797607888.2860265
     },
     "META": {
-      "price": 711.72998046875,
+      "price": 712.2100219726562,
       "volume_ratio": 0.0,
-      "ts": 1797610849.8698661,
+      "ts": 1797611452.036181,
       "last_full_scan_ts": 1797607894.9090815
     },
     "MSFT": {
-      "price": 450.0249938964844,
+      "price": 449.82000732421875,
       "volume_ratio": 0.0,
-      "ts": 1797610850.1061287,
+      "ts": 1797611452.3802373,
       "last_full_scan_ts": 1797607900.450769
     },
     "NVDA": {
-      "price": 137.32699584960938,
+      "price": 137.75,
       "volume_ratio": 0.0,
-      "ts": 1797610850.3228917,
-      "last_full_scan_ts": 1797610259.2041607
+      "ts": 1797611452.7610753,
+      "last_full_scan_ts": 1797611486.4690468
     },
     "QQQ": {
-      "price": 672.9400024414062,
+      "price": 674.3300170898438,
       "volume_ratio": 0.0,
-      "ts": 1797610850.628362,
+      "ts": 1797611453.0650098,
       "last_full_scan_ts": 1797609060.5071979
     },
     "SPY": {
-      "price": 725.1699829101562,
+      "price": 726.5050048828125,
       "volume_ratio": 0.0,
-      "ts": 1797610850.8551648,
+      "ts": 1797611453.408426,
       "last_full_scan_ts": 1797607916.083799
     },
     "TSLA": {
-      "price": 390.885009765625,
+      "price": 391.0400085449219,
       "volume_ratio": 0.0,
-      "ts": 1797610851.0844421,
+      "ts": 1797611453.6712556,
       "last_full_scan_ts": 1797610263.9037547
     }
   },
@@ -61,7 +61,7 @@
     },
     "AAPL": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9RzTsUHRGGraV5ZiAjW, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9WZPdMp3P7bPMMVzcR5, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
       "was_flagged": true,
@@ -70,7 +70,7 @@
     },
     "NVDA": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9V25B7xBBSwsTZ4DhTq, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9WaYRiyPJCi9NdvHiZ8, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
       "was_flagged": true,
@@ -123,5 +123,5 @@
       "score": 0
     }
   },
-  "saved_at": "2026-12-18T11:20:51-05:00"
+  "saved_at": "2026-12-18T11:31:28-05:00"
 }
