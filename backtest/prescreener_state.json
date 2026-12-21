@@ -1,51 +1,51 @@
 {
   "snapshots": {
     "AAPL": {
-      "price": 340.8500061035156,
+      "price": 340.1400146484375,
       "volume_ratio": 0.0,
-      "ts": 1797870645.2530587,
-      "last_full_scan_ts": 1797867057.946856
+      "ts": 1797871253.8488405,
+      "last_full_scan_ts": 1797871260.63391
     },
     "AMZN": {
-      "price": 267.4649963378906,
+      "price": 267.7598876953125,
       "volume_ratio": 0.0,
-      "ts": 1797870645.4613183,
+      "ts": 1797871254.05668,
       "last_full_scan_ts": 1797870056.0081403
     },
     "META": {
-      "price": 731.135009765625,
+      "price": 730.239990234375,
       "volume_ratio": 0.0,
-      "ts": 1797870645.7371943,
+      "ts": 1797871254.3097894,
       "last_full_scan_ts": 1797869458.32095
     },
     "MSFT": {
-      "price": 464.9700012207031,
+      "price": 464.6600036621094,
       "volume_ratio": 0.0,
-      "ts": 1797870645.9804702,
-      "last_full_scan_ts": 1797867076.7210162
+      "ts": 1797871254.5939028,
+      "last_full_scan_ts": 1797871267.5252345
     },
     "NVDA": {
-      "price": 141.52499389648438,
+      "price": 141.52000427246094,
       "volume_ratio": 0.0,
-      "ts": 1797870646.1882715,
+      "ts": 1797871254.8790815,
       "last_full_scan_ts": 1797870066.2085643
     },
     "QQQ": {
-      "price": 674.530029296875,
+      "price": 674.5900268554688,
       "volume_ratio": 0.0,
-      "ts": 1797870646.486212,
+      "ts": 1797871255.1165943,
       "last_full_scan_ts": 1797870072.762409
     },
     "SPY": {
-      "price": 730.5399780273438,
+      "price": 730.2999877929688,
       "volume_ratio": 0.0,
-      "ts": 1797870646.7594502,
-      "last_full_scan_ts": 1797867089.3427815
+      "ts": 1797871255.3546846,
+      "last_full_scan_ts": 1797871274.0663767
     },
     "TSLA": {
-      "price": 394.5101013183594,
+      "price": 394.2869873046875,
       "volume_ratio": 0.0,
-      "ts": 1797870646.9458365,
+      "ts": 1797871255.555912,
       "last_full_scan_ts": 1797870081.8861482
     }
   },
@@ -61,10 +61,10 @@
     },
     "AAPL": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiF7PpFGZJBddUMWWCX7o, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFCjcFb93LqxqASzncq6, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790606319.7844503,
       "score": 0
     },
@@ -79,10 +79,10 @@
     },
     "MSFT": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiF7RCgfbJxgi5aZLV4zj, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFCk83yFPm2H1aE42VPa, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790693488.5340235,
       "score": 0
     },
@@ -115,13 +115,13 @@
     },
     "SPY": {
       "result": {
-        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiF7S8cctLg23QG8HAf2P, path: /v1/messages, type: invalid_request_error)",
+        "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFCkc4DDfjuz8nhcK9Gx, path: /v1/messages, type: invalid_request_error)",
         "analysis": null
       },
-      "was_flagged": true,
+      "was_flagged": false,
       "cached_at": 1790700684.2733877,
       "score": 0
     }
   },
-  "saved_at": "2026-12-21T11:30:46-05:00"
+  "saved_at": "2026-12-21T11:41:16-05:00"
 }
